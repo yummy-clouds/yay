@@ -1,1 +1,2 @@
-# YUKTI_OS
+# Custom Operating System 
+making it from scratch with c
